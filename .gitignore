@@ -1,0 +1,39 @@
+# Gradle and Kotlin
+.gradle/
+.kotlin/
+build/
+local.properties
+
+# Android build outputs and profiling data
+.externalNativeBuild/
+.cxx/
+/captures/
+*.apk
+*.aab
+*.apks
+*.hprof
+
+# Local signing keys and credentials
+*.jks
+*.keystore
+keystore.properties
+key.properties
+secrets.properties
+
+# Android Studio local state
+*.iml
+/.idea/caches/
+/.idea/libraries/
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/deploymentTargetSelector.xml
+/.idea/deploymentTargetDropDown.xml
+/.idea/deviceManager.xml
+/.idea/deviceStreaming.xml
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
